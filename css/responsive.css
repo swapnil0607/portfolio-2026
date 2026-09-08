@@ -589,6 +589,28 @@
     gap: 12px;
   }
 
+  .hero .hero-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .hero .hero-actions .btn-primary {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  .hero .hero-actions .btn-secondary,
+  .hero .hero-actions .btn-tertiary {
+    grid-column: span 1;
+    width: 100%;
+    padding: 0 12px;
+    font-size: 0.86rem;
+    white-space: nowrap;
+    min-height: 46px;
+  }
+
   .hero-actions,
   .btn {
     width: 100%;
@@ -1126,6 +1148,18 @@
 
   .widget-preview-slider iframe {
     transform: scale(0.235);
+  }
+
+  .hero .hero-actions .btn-secondary,
+  .hero .hero-actions .btn-tertiary {
+    padding: 0 8px;
+    font-size: 0.81rem;
+    gap: 5px;
+  }
+
+  .hero .hero-actions .btn-tertiary .btn-icon {
+    width: 14px;
+    height: 14px;
   }
 }
 

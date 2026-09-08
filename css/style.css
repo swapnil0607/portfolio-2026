@@ -511,9 +511,39 @@ textarea {
 }
 
 .btn-secondary:hover {
-  border-color: rgba(255, 255, 255, 0.3);
-  background: rgba(255, 255, 255, 0.1);
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+  border-color: rgba(34, 211, 238, 0.35);
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25), 0 0 18px rgba(34, 211, 238, 0.1);
+}
+
+.btn-tertiary {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  color: #ffffff;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  gap: 8px;
+}
+
+.btn-tertiary .btn-icon {
+  stroke: var(--primary);
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  transition: transform 0.25s var(--ease-apple), stroke 0.25s var(--ease-apple);
+}
+
+.btn-tertiary:hover {
+  border-color: rgba(34, 211, 238, 0.55);
+  background: rgba(34, 211, 238, 0.12);
+  color: #ffffff;
+  box-shadow: 0 10px 28px rgba(34, 211, 238, 0.22), 0 0 16px rgba(34, 211, 238, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  transform: translateY(-2px);
+}
+
+.btn-tertiary:hover .btn-icon {
+  stroke: #ffffff;
+  transform: translateY(2px);
 }
 
 .hero-visual {
